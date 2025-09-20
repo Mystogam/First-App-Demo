@@ -11,7 +11,7 @@ struct ContentView: View {
     var body: some View {
         ZStack {
             // Background layer
-            Color.blue
+            Color.black//changes color of the background
                 .ignoresSafeArea() // Fill edge-to-edge under status bar and home indicator
 
             // Foreground content
@@ -21,7 +21,7 @@ struct ContentView: View {
                     .foregroundStyle(.tint)
                 Text("Hello, world!")
                 Text(firstGreeting)
-                Text("This is a Demo For My Swift APP")
+                Text("This is a Demo For My Swift App")
             }
             .padding()
         }
