@@ -6,7 +6,7 @@
 //
 
 import SwiftUI
-
+let firstGreeting = "Welcome!"
 struct ContentView: View {
     var body: some View {
         VStack {
@@ -14,6 +14,8 @@ struct ContentView: View {
                 .imageScale(.large)
                 .foregroundStyle(.tint)
             Text("Hello, world!")
+            Text(firstGreeting)
+            Text("This is a Demo For My Swift APP")
         }
         .padding()
     }
